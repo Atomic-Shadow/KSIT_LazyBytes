@@ -1,0 +1,6 @@
+{
+  "name": "Remix: AutoJourney",
+  "description": "An autonomous AI travel planner that converts user requests into complete, adaptive itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
